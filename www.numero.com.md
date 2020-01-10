@@ -1,0 +1,1 @@
+**Mejora 1**: Quiero un Metodo que se llame NumeroPrimo que el usuario introduzca un numero entre el 1 al 7, 
