@@ -1,1 +1,2 @@
-**Mejora 1**: Quiero un Metodo que se llame NumeroPrimo que el usuario introduzca un numero entre el 1 al 7, 
+**Mejora 5**: Quiero un Metodo que se llame NumeroPrimo, tienes que pasar la variable tipo int que se llama primo(que esta en el main) para saber si es primo o no, si lo es tienes que poner un mensaje que me diga que el numero es primo y si no lo es un mensaje que no es primo
+**Mejora 2**: 
