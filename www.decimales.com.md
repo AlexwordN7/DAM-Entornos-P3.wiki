@@ -1,3 +1,3 @@
 **Mejora 9** Quiero un método que se llame Redondear, tienes que pedir al usuario que introduzca números, el mensaje de introducir un numero tiene que repetirse dos veces para introducir dos números diferentes que incluyan decimales, tienes que calcular esos números para que me redondeen a la alza, es decir, si tu introduces un 4.5 y después un 4,2 el primero tiene que ser un 5 y el segundo tiene que ser un 4
  
-**Mejora 10 ** Partiendo de la mejora 9 (Redondear) los numeros que se han introducido se tienen que eliminar los decimales que contengan, es decir si el usuario mete un 4,5 se tiene que quedar en un 4, eliminando los usuarios 
+**Mejora 10** Partiendo de la mejora 9 (Redondear) los numeros que se han introducido se tienen que eliminar los decimales que contengan, es decir si el usuario mete un 4,5 se tiene que quedar en un 4, eliminando los usuarios 
