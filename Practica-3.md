@@ -13,7 +13,7 @@ proyecto que deberá realizar una mejora de este bloque.
 
 [Array](www.Array.com)
 
-[Numero](www.decimales.com)
+[Numero](www.numero.com)
 
 [String](www.lol.com)
 
