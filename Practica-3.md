@@ -17,4 +17,4 @@ proyecto que deberá realizar una mejora de este bloque.
 
 [String](www.string.com)
 
-[Decimales](www.nintendi.com)
+[Decimales](www.decimales.com)
