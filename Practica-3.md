@@ -11,7 +11,7 @@ proyecto que deberá realizar una mejora de este bloque.
 
 **Tareas ha realizar**
 
-[Array](www.xbox.com)
+[Array](www.Array.com)
 
 [Numero](www.playstation.com)
 
