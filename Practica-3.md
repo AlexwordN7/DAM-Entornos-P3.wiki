@@ -15,6 +15,6 @@ proyecto que deberá realizar una mejora de este bloque.
 
 [Numero](www.numero.com)
 
-[String](www.lol.com)
+[String](www.string.com)
 
 [Decimales](www.nintendi.com)
