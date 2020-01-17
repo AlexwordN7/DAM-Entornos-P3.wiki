@@ -1,2 +1,3 @@
 **Mejora 5**: Quiero un Metodo que se llame NumeroPrimo, tienes que pasar la variable tipo int que se llama primo(que esta en el main) para saber si es primo o no, si lo es tienes que poner un mensaje que me diga que el numero es primo y si no lo es un mensaje que no es primo
-**Mejora 2**: 
+
+**Mejora 2**: Quiero un metodo que se llame NumeroFactorial, en ese metodo tienes que meter las variables numero y factorial, tienes que pedir al usuario que ponga los numeros que quiera, pero solo que se pueda introducir 5 numeros, despues tienes que calcular esos numeros para que salga el factorial, cuando estén resueltos tiene que salir un mensaje que me diga... el resultado es..
